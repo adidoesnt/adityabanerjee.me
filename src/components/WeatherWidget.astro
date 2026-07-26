@@ -105,41 +105,12 @@ const icons: { key: string; Icon: typeof Sun }[] = [
 		}
 	}
 
-	async function reverseGeocode(lat: number, lon: number): Promise<string> {
-		try {
-			const res = await fetch(
-				`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=en`,
-			);
-			if (!res.ok) throw new Error('reverse geocode failed');
-			const data = await res.json();
-			return data.city || data.locality || 'Your location';
-		} catch {
-			return 'Your location';
-		}
-	}
-
-	function fetchFreshWeather() {
-		if ('geolocation' in navigator) {
-			navigator.geolocation.getCurrentPosition(
-				async (position) => {
-					const { latitude, longitude } = position.coords;
-					const place = await reverseGeocode(latitude, longitude);
-					loadWeather(latitude, longitude, place);
-				},
-				() => loadWeather(LONDON.lat, LONDON.lon, LONDON.place),
-				{ timeout: 5000, maximumAge: 600000 },
-			);
-		} else {
-			loadWeather(LONDON.lat, LONDON.lon, LONDON.place);
-		}
-	}
-
 	function initWeatherWidgets() {
 		const cached = readCache();
 		if (cached) {
 			applyWeather(cached.place, cached.temperature, cached.weathercode);
 		} else {
-			fetchFreshWeather();
+			loadWeather(LONDON.lat, LONDON.lon, LONDON.place);
 		}
 	}
 
