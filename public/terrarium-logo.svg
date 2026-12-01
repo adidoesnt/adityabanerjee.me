@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+	<rect width="64" height="64" rx="8" fill="#0d1014"/>
+	<g fill="#1c221e">
+		<rect x="4" y="4" width="11" height="11"/><rect x="16" y="4" width="11" height="11"/><rect x="28" y="4" width="11" height="11"/><rect x="40" y="4" width="11" height="11"/><rect x="52" y="4" width="8" height="11"/>
+		<rect x="4" y="16" width="11" height="11"/><rect x="16" y="16" width="11" height="11"/><rect x="28" y="16" width="11" height="11"/><rect x="40" y="16" width="11" height="11"/><rect x="52" y="16" width="8" height="11"/>
+		<rect x="4" y="28" width="11" height="11"/><rect x="16" y="28" width="11" height="11"/><rect x="28" y="28" width="11" height="11"/><rect x="40" y="28" width="11" height="11"/><rect x="52" y="28" width="8" height="11"/>
+		<rect x="4" y="40" width="11" height="11"/><rect x="16" y="40" width="11" height="11"/><rect x="28" y="40" width="11" height="11"/><rect x="40" y="40" width="11" height="11"/><rect x="52" y="40" width="8" height="11"/>
+		<rect x="4" y="52" width="11" height="8"/><rect x="16" y="52" width="11" height="8"/><rect x="28" y="52" width="11" height="8"/><rect x="40" y="52" width="11" height="8"/><rect x="52" y="52" width="8" height="8"/>
+	</g>
+	<g fill="#4a4441">
+		<rect x="40" y="16" width="11" height="11"/>
+		<rect x="4" y="40" width="11" height="11"/>
+		<rect x="16" y="40" width="11" height="11"/>
+	</g>
+	<g fill="#e0365f">
+		<circle cx="21.5" cy="9.5" r="3"/>
+		<circle cx="45.5" cy="45.5" r="3"/>
+		<circle cx="9.5" cy="21.5" r="3"/>
+	</g>
+	<circle cx="33.5" cy="32.5" r="5" fill="#f5c430"/>
+	<rect x="28.5" y="38.5" width="8" height="1.6" fill="#5fd068"/>
+</svg>
