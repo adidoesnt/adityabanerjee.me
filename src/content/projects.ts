@@ -1,6 +1,8 @@
 export interface FeaturedProject {
 	name: string;
 	href: string;
+	/** Text for the popup's link button; defaults to "GitHub". */
+	linkLabel?: string;
 	imageSrc: string;
 	description: string;
 	longDescription: string[];
@@ -14,15 +16,16 @@ export const fallbackDescription = 'This project does not have a description.';
 
 export const featuredProjects: FeaturedProject[] = [
 	{
-		name: 'Beings of Habit',
-		href: 'https://github.com/adidoesnt/beingsofhabit',
-		imageSrc: '/boh-logo.svg',
-		description: 'A holistic health and wellness platform exploring fitness, nutrition and well-being.',
+		name: 'builtwithhabit.com',
+		href: 'https://builtwithhabit.com',
+		linkLabel: 'Website',
+		imageSrc: '/bwh-logo.png',
+		description: 'The website and blog for builtwithhabit, a personal training and activewear brand.',
 		longDescription: [
-			'Being of Habit is a holistic health and wellness platform that aims to explore 3 central pillars of life: fitness, nutrition and well-being. It was conceptualised by my girlfriend Ishita, aiming to explore the latest in the health and wellness space, drawing inspiration from evidence-based podcasts, books, publications, social media and more.',
-			"The platform was originally created using SquareSpace, which lacks the flexibility that Ishita wanted. As a result, we started rebuilding the platform using NextJS and TailwindCSS. Additionally, we created a simple CMS to allow the website's blog section to be managed easily.",
-			'I also took this project as a learning opportunity; I explored potential technology stacks and analysed them to choose what I felt would be the best fit for the project. I also gained hands-on experience with AWS and Terraform, which I used to deploy our custom CMS.',
-			'This project is currently in progress, but the GitHub repository can be found <a class="text-primary underline hover:opacity-70" href="https://github.com/adidoesnt/beingsofhabit" target="_blank" rel="noopener noreferrer">here</a>.',
+			'builtwithhabit is a fitness and wellness brand founded by my partner Ishita, offering tailored personal training programs and skin-safe, high-performance activewear. It grew out of Beings of Habit, the health and wellness platform we previously worked on together. This is its public website, where visitors can learn about the brand, explore training packages, join the activewear waitlist and read the blog.',
+			'The site is built with <b>Astro and Svelte islands</b>, styled with Tailwind CSS and daisyUI, and deployed on Vercel. It lives in a Turborepo monorepo using Bun workspaces, alongside the other builtwithhabit apps, and shares UI components and styling with them.',
+			'The contact form sends email through AWS SES, and an AWS Lambda function forwards mail sent to builtwithhabit addresses (SES → S3 → Lambda). I also wrote a <b>Claude Code plugin</b> that lets non-technical collaborators write, publish and deploy blog posts without touching git.',
+			'You can visit the website <a class="text-primary underline hover:opacity-70" href="https://builtwithhabit.com" target="_blank" rel="noopener noreferrer">here</a>.',
 		],
 	},
 	{

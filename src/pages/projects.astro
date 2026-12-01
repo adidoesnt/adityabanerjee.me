@@ -122,6 +122,7 @@ const cardClass =
 	interface FeaturedProject {
 		name: string;
 		href: string;
+		linkLabel?: string;
 		imageSrc: string;
 		description: string;
 		longDescription: string[];
@@ -144,6 +145,7 @@ const cardClass =
 
 			title.textContent = project.name;
 			link.href = project.href;
+			link.textContent = `${project.linkLabel ?? 'GitHub'} ↗`;
 			image.src = project.imageSrc;
 			image.alt = project.name;
 
